@@ -1,78 +1,88 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
-  <head>
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Mis Mascotas</title>
     <link rel="stylesheet" href="style2.css" />
-  </head>
-  <body>
+</head>
+<body>
     <header>
-      <h1>Mis Mascotas</h1>
+        <h1>Mis Mascotas</h1>
+        <!-- INTERACTIVIDAD: Botón de bienvenida y párrafo que cambia -->
+        <button onclick="mostrarBienvenida()">¡Haz clic aquí!</button>
+        <p id="texto-saludo">Descubre a mis amigos peludos.</p>
     </header>
 
     <main>
-      <section>
-        <article>
-          <img src="/img/perro.jpg" alt="Foto de un perro" width="300" />
-          <h3>Max</h3>
-          <p>
-            Es un Golden Retriever muy juguetón al que le encanta correr en el
-            parque y atrapar pelotas.
-          </p>
-        </article>
+        <section>
+            <!-- MASCOTA 1 -->
+            <article>
+                <img src="/img/perro.jpg" alt="Foto de un perro" width="300" />
+                <h3>Max</h3>
+                <button onclick="toggleMascota('info-max')">Ver detalles</button>
+                <p id="info-max" style="display: none;">
+                    Es un Golden Retriever muy juguetón al que le encanta correr en el parque y atrapar pelotas.
+                </p>
+            </article>
 
-        <article>
-          <img src="/img/gatica.jpg" alt="Foto de un gato" width="300" />
-          <h3>Luna</h3>
-          <p>
-            Una gatita siamesa muy tranquila que disfruta pasar la tarde
-            durmiendo cerca de la ventana.
-          </p>
-        </article>
+            <!-- MASCOTA 2 -->
+            <article>
+                <img src="/img/gatica.jpg" alt="Foto de un gato" width="300" />
+                <h3>Luna</h3>
+                <button onclick="toggleMascota('info-luna')">Ver detalles</button>
+                <p id="info-luna" style="display: none;">
+                    Una gatita siamesa muy tranquila que disfruta pasar la tarde durmiendo cerca de la ventana.
+                </p>
+            </article>
 
-        <article>
-          <img src="/img/hamster.jpg" alt="Foto de un hámster" width="300" />
-          <h3>Pipo</h3>
-          <p>
-            Un pequeño hámster muy activo, experto en escapar de su jaula y
-            esconder semillas.
-          </p>
-        </article>
+            <!-- MASCOTA 3 -->
+            <article>
+                <img src="/img/hamster.jpg" alt="Foto de un hámster" width="300" />
+                <h3>Pipo</h3>
+                <button onclick="toggleMascota('info-pipo')">Ver detalles</button>
+                <p id="info-pipo" style="display: none;">
+                    Un pequeño hámster muy activo, experto en escapar de su jaula y esconder semillas.
+                </p>
+            </article>
 
-        <article>
-          <img src="/img/perro2.jpg" alt="fot de segundo perro" width="300" />
-          <h3>pop</h3>
-          <p>
-            El Dóberman es un perro de gran tamaño, musculoso y elegante, 
-            conocido por su alta inteligencia, lealtad y fuerte instinto de 
-            protección.
-          </p>
+            <!-- MASCOTA 4 -->
+            <article>
+                <img src="/img/perro2.jpg" alt="foto de segundo perro" width="300" />
+                <h3>Pop</h3>
+                <button onclick="toggleMascota('info-pop')">Ver detalles</button>
+                <p id="info-pop" style="display: none;">
+                    El Dóberman es un perro de gran tamaño, musculoso y elegante, conocido por su inteligencia y lealtad.
+                </p>
+            </article>
 
-        <article>
-          <img src="/img/gato2.jpg" alt="segundo gato" width="300"  />
-          <h3>paty</h3>
-          <p>
-              conocidos por su independencia, curiosidad y aseo meticuloso. 
-              Poseen garras retráctiles, una columna vertebral flexible,
-              excelente visión nocturna, oído agudo y bigotes sensitivos. 
-          </p>
-        </article>
+            <!-- MASCOTA 5 -->
+            <article>
+                <img src="/img/gato2.jpg" alt="segundo gato" width="300"  />
+                <h3>Paty</h3>
+                <button onclick="toggleMascota('info-paty')">Ver detalles</button>
+                <p id="info-paty" style="display: none;">
+                    Conocidos por su independencia y aseo meticuloso. Poseen excelente visión nocturna y agudo oído.
+                </p>
+            </article>
 
-        <article>
-            <img src="/img/ardilla.jpg" alt="animal nuevo" width="300"  />
-            <h3>dilan</h3>
-            <p>
-              Las ardillas son roedores ágiles y arborícolas de la familia Sciuridae, 
-              caracterizados por su larga cola peluda, ojos grandes y dientes incisivos 
-              de crecimiento constante
-            </p>
-        </article>
-      </section>
+            <!-- MASCOTA 6 -->
+            <article>
+                <img src="/img/ardilla.jpg" alt="animal nuevo" width="300"  />
+                <h3>Dilan</h3>
+                <button onclick="toggleMascota('info-dilan')">Ver detalles</button>
+                <p id="info-dilan" style="display: none;">
+                    Las ardillas son roedores ágiles caracterizados por su larga cola peluda y dientes de crecimiento constante.
+                </p>
+            </article>
+        </section>
     </main>
 
     <footer>
-      <p><a href="index2.html">Volver al Portafolio</a></p>
+        <p><a href="index2.html">Volver al Portafolio</a></p>
     </footer>
-  </body>
+
+    <!-- ENLACE AL JAVASCRIPT -->
+    <script src="script.js"></script>
+</body>
 </html>
